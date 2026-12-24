@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 144" role="img" aria-labelledby="title desc">
+  <title id="title">Taydence Integrated Solutions shield</title>
+  <desc id="desc">A forest-green shield with a clean camera-lens and circuit motif.</desc>
+  <defs>
+    <linearGradient id="shield" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1B5742"/>
+      <stop offset="1" stop-color="#0D2F24"/>
+    </linearGradient>
+  </defs>
+  <path d="M64 5 116 24v40c0 34-21 57-52 74C33 121 12 98 12 64V24L64 5Z" fill="url(#shield)" stroke="#B99B67" stroke-width="3"/>
+  <path d="M64 15 106 30v34c0 27-16 47-42 61C38 111 22 91 22 64V30l42-15Z" fill="none" stroke="#A8BDAE" stroke-width="1.5" opacity=".85"/>
+  <circle cx="64" cy="61" r="19" fill="none" stroke="#F5F3EA" stroke-width="3"/>
+  <circle cx="64" cy="61" r="9" fill="none" stroke="#A8BDAE" stroke-width="3"/>
+  <path d="M64 42V29m0 64V80M45 61H32m64 0H83M50 47l-9-9m46 46-9-9m0-28 9-9m-46 46 9-9" fill="none" stroke="#A8BDAE" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="64" cy="29" r="3" fill="#B99B67"/><circle cx="32" cy="61" r="3" fill="#B99B67"/><circle cx="96" cy="61" r="3" fill="#B99B67"/>
+  <path d="M43 101h42" stroke="#F5F3EA" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+</svg>
